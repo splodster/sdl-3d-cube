@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/bin.dir/main.c.o -o bin  /usr/lib/x86_64-linux-gnu/libSDL2main.a /usr/lib/x86_64-linux-gnu/libSDL2.so -lm 
