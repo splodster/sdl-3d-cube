@@ -1,3 +1,0 @@
-/home/adil/code/c/3d-cube/CMakeFiles/bin.dir
-/home/adil/code/c/3d-cube/CMakeFiles/edit_cache.dir
-/home/adil/code/c/3d-cube/CMakeFiles/rebuild_cache.dir

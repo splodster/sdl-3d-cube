@@ -1,5 +1,5 @@
 CMakeCache.txt
-CmakeFiles/
+CMakeFiles/
 CMakeScripts/
 Testing/
 Makefile
@@ -10,4 +10,5 @@ CTestTestfile.cmake
 _deps/
 build/
 bin/
+bin
 out/
